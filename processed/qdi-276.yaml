@@ -12,6 +12,8 @@ comments1: 'Other possible date of birth: 1979. He is a cousin of Ghazy Fezza Hi
   Al Mazidih (QDi.277). Financial facilitator of the Islamic State in Iraq and the
   Levant, listed as Al-Qaida in Iraq (AQI) (QDe.115) as of 2015 INTERPOL-UN Security
   Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals'
+nationalities:
+- value: Syrian Arab Republic
 list_type:
   value:
   - UN List
@@ -21,6 +23,7 @@ last_day_updated:
   - '2016-01-15'
   - '2019-05-01'
   - '2022-11-08'
+  - '2026-12-10'
 aliases:
 - quality: Good
   alias_name: Akram Turki Al-Hishan

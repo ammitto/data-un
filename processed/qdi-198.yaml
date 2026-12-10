@@ -24,6 +24,7 @@ last_day_updated:
   - '2019-12-06'
   - '2023-10-30'
   - '2026-11-20'
+  - '2026-12-10'
 aliases:
 - quality: Good
   alias_name: Hani Yousef Al-Sebai
@@ -62,6 +63,6 @@ date_of_birth:
 - type_of_date: EXACT
   date: '1960-06-16'
 place_of_birth:
-- city: Qaylubiyah
+- state_province: Qaylubiyah Governorate
   country: Egypt
 documents:

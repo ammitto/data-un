@@ -21,18 +21,18 @@ last_day_updated:
   - '2010-01-25'
   - '2011-12-13'
   - '2012-11-15'
-  - '2015-12-10'
   - '2019-05-01'
   - '2022-11-08'
+  - '2026-12-10'
 aliases:
 - quality: Good
   alias_name: Kaua Omar Achmed
 - quality: Good
   alias_name: Kawa Hamawandi
-- quality: Good
-  alias_name: Kawa Omar Ahmed
 addresses:
-- street: Arbil – Qushtuba – house no. SH 11, alley 5380
+- street: House no. SH 11, Alley 5380
+  city: Qushtupa
+  state_province: Erbil Governorate
   country: Iraq
 date_of_birth:
 - type_of_date: EXACT
