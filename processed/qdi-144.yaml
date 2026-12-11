@@ -25,15 +25,18 @@ last_day_updated:
   - '2019-03-29'
   - '2019-05-01'
   - '2022-11-08'
+  - '2026-12-10'
 aliases:
 - quality: Good
   alias_name: Abdelhamid Al Kurdi
 addresses:
-- city: Sulaymaniya
+- state_province: Sulaymaniya Governorate
   country: Iraq
 date_of_birth:
 - type_of_date: EXACT
   date: '1975-11-01'
+- type_of_date: EXACT
+  date: '1974-11-01'
 place_of_birth:
 - city: Poshok
   country: Iraq
