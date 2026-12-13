@@ -23,11 +23,11 @@ last_day_updated:
 aliases:
 - quality: Low
   alias_name: Muslim Abu Abdurrahman
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1978-10-19'
 place_of_birth:
 - city: Oslo
   country: Norway
-documents:
+documents: []

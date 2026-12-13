@@ -14,10 +14,10 @@ last_day_updated:
   value:
   - '2019-05-01'
   - '2022-11-08'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1947
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

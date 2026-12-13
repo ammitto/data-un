@@ -30,7 +30,7 @@ aliases:
   alias_name: 'Abu Muhammad Al-Kadari (original script: Абу Мухаммад Аль-Кадари)'
 - quality: Low
   alias_name: 'Muhamadmuhtar (original script: Мухамадмухтар)'
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1981-03-09'

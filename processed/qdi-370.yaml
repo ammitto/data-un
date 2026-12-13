@@ -31,7 +31,7 @@ aliases:
   alias_name: Tarad Aljarba
 - quality: Low
   alias_name: Abu-Muhammad al-Shimali
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1979-11-20'

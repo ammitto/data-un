@@ -24,7 +24,7 @@ aliases:
   alias_name: Aboud Rogo Muhammad
 - quality: Good
   alias_name: Aboud Rogo Mohamed
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1960-11-11'
@@ -37,4 +37,4 @@ date_of_birth:
 place_of_birth:
 - city: Lamu Island
   country: Kenya
-documents:
+documents: []

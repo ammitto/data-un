@@ -16,7 +16,7 @@ nationalities:
 - value: Yemen
 designations:
 - values:
-  - 'Major General, Houthi Chief of General Staff '
+  - Major General, Houthi Chief of General Staff
 list_type:
   value:
   - UN List
@@ -31,4 +31,4 @@ date_of_birth:
 place_of_birth:
 - state_province: Izla Dhaen, Wahha District, Hajjar Governorate
   country: Yemen
-documents:
+documents: []

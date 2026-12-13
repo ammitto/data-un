@@ -32,7 +32,7 @@ aliases:
   alias_name: Mullah Mad Aman Ustad Noorzai
 - quality: Low
   alias_name: Sanaullah
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1970
@@ -40,4 +40,4 @@ place_of_birth:
 - city: Bande Tumur Village, Maiwand District
   state_province: Kandahar Province
   country: Afghanistan
-documents:
+documents: []

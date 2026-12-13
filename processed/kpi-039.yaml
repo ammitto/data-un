@@ -10,15 +10,15 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - "Director-General of the External Affairs Bureau of the General Bureau of\nAtomic
-    Energy (GBAE) "
+  - Director-General of the External Affairs Bureau of the General Bureau of Atomic
+    Energy (GBAE)
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1951-01-23'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

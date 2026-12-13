@@ -16,7 +16,7 @@ aliases:
   alias_name: Faris Mana'a
 - quality: Good
   alias_name: Fares Mohammed Manaa
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1965-02-08'

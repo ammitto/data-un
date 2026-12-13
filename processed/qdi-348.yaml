@@ -24,7 +24,7 @@ aliases:
   alias_name: Angga Dimas Persadha
 - quality: Good
   alias_name: Angga Dimas Prasondha
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1985-03-04'

@@ -15,8 +15,8 @@ nationalities:
 - value: Uganda
 designations:
 - values:
-  - 'Commander, doctor and head of external logistics of the Allied Democratic Forces
-    (ADF) (CDe.001) '
+  - Commander, doctor and head of external logistics of the Allied Democratic Forces
+    (ADF) (CDe.001)
 list_type:
   value:
   - UN List
@@ -41,4 +41,4 @@ place_of_birth:
 - city: Kampala District
   state_province: " Central Region"
   country: Uganda
-documents:
+documents: []

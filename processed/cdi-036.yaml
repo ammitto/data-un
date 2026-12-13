@@ -14,9 +14,7 @@ nationalities:
 - value: Uganda
 designations:
 - values:
-  - |-
-    Overall leader of the Allied Democratic Forces (ADF)
-                    (CDe.001).
+  - Overall leader of the Allied Democratic Forces (ADF) (CDe.001).
 list_type:
   value:
   - UN List
@@ -38,5 +36,5 @@ addresses:
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1977
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

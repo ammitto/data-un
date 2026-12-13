@@ -16,7 +16,7 @@ list_type:
 aliases:
 - quality: Good
   alias_name: André Kalume
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1966
@@ -24,4 +24,4 @@ place_of_birth:
 - city: Cellule Nyagitabire, Sector Ruvune, Commune Kinyami
   state_province: Prefecture Byumba
   country: Rwanda
-documents:
+documents: []

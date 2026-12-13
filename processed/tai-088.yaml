@@ -26,11 +26,11 @@ aliases:
   alias_name: Mullah Jabbar
 - quality: Low
   alias_name: Muawin Jabbar
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1958
 place_of_birth:
 - state_province: Zabul Province
   country: Afghanistan
-documents:
+documents: []

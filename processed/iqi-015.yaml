@@ -13,12 +13,12 @@ nationalities:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1954
 place_of_birth:
 - city: Tikrit
   country: Iraq
-documents:
+documents: []

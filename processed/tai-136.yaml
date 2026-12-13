@@ -23,8 +23,8 @@ last_day_updated:
   - '2007-09-21'
   - '2011-11-29'
   - '2012-08-13'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1934

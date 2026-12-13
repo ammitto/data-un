@@ -22,11 +22,11 @@ aliases:
   alias_name: "'Ali Manahi 'Ali al-Mahaydali al-'Utaybi"
 - quality: Low
   alias_name: Ghassan al-Tajiki
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1984-05-19'
 place_of_birth:
 - city: al-Duwadmi
   country: Saudi Arabia
-documents:
+documents: []

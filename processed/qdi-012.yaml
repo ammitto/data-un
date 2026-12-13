@@ -45,7 +45,7 @@ aliases:
   alias_name: Abd al-Muhayman
 - quality: Low
   alias_name: Abu Ayub
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1961

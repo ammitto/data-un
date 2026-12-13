@@ -29,7 +29,7 @@ aliases:
   alias_name: Achraf Ben Fathi Ben Mabrouk Guizani
 - quality: Good
   alias_name: Abu Obeida El Kefi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1991-10-05'

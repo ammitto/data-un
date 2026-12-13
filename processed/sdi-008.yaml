@@ -17,12 +17,12 @@ designations:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1972-01-01'
 place_of_birth:
 - city: " Khartoum"
   country: Sudan
-documents:
+documents: []

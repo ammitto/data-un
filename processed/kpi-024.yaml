@@ -28,11 +28,11 @@ aliases:
   alias_name: Kim Young-Cheol
 - quality: Good
   alias_name: Young-Chul
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1962-02-18'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '472310168'

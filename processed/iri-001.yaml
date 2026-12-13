@@ -12,17 +12,15 @@ comments1: |-
   I.47.C.1].
 designations:
 - values:
-  - |-
-    Senior Ministry of Defence and Armed Forces Logistics (MODAFL)
-    Scientist
+  - Senior Ministry of Defence and Armed Forces Logistics (MODAFL) Scientist
 list_type:
   value:
   - UN List
 last_day_updated:
   value:
   - '2014-12-17'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1958
@@ -31,4 +29,4 @@ date_of_birth:
 place_of_birth:
 - city: Abadan
   country: Iran (Islamic Republic of)
-documents:
+documents: []

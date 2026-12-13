@@ -12,9 +12,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Repatriation Attache, Taliban Consulate General, Quetta,
-    Pakistan
+  - Repatriation Attache, Taliban Consulate General, Quetta, Pakistan
 list_type:
   value:
   - UN List
@@ -23,8 +21,8 @@ last_day_updated:
   - '2003-09-03'
   - '2007-09-21'
   - '2011-11-29'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1973

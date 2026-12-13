@@ -39,7 +39,7 @@ aliases:
   alias_name: General Nkunda
 - quality: Low
   alias_name: Papa Six
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1967-02-06'
@@ -49,4 +49,4 @@ place_of_birth:
 - city: Rutshuru
   state_province: North Kivu
   country: Democratic Republic of the Congo
-documents:
+documents: []

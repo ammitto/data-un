@@ -16,10 +16,7 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Former
-                    overseas Foreign Trade Bank
-                    representative
+  - Former overseas Foreign Trade Bank representative
 list_type:
   value:
   - UN List
@@ -29,9 +26,9 @@ last_day_updated:
 aliases:
 - quality: Low
   alias_name: Choe Sok Min
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1978-07-25'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

@@ -16,7 +16,7 @@ comments1: Listed pursuant to paragraph 8(a) of resolution 1844 (2008) as “Eng
   Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals
 designations:
 - values:
-  - 'Deputy leader of Al-Shabaab '
+  - Deputy leader of Al-Shabaab
 list_type:
   value:
   - UN List
@@ -27,7 +27,7 @@ aliases:
   alias_name: Ibrahim Afghan
 - quality: Good
   alias_name: Sheikh Abukar
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1972
@@ -35,5 +35,5 @@ date_of_birth:
   year: 1971
 - type_of_date: EXACT
   year: 1973
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

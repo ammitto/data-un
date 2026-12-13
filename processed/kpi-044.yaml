@@ -10,20 +10,18 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    President of Korea Kumsan Trading Corporation, a company that procures
-    supplies for General Bureau of Atomic Energy and serves as a cash route to the
-    DPRK
+  - President of Korea Kumsan Trading Corporation, a company that procures supplies
+    for General Bureau of Atomic Energy and serves as a cash route to the DPRK
 list_type:
   value:
   - UN List
-aliases:
+aliases: []
 addresses:
 - country: Democratic People's Republic of Korea
 date_of_birth:
 - type_of_date: EXACT
   date: '1970-02-19'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '563120238'

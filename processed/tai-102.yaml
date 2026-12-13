@@ -38,7 +38,7 @@ aliases:
   alias_name: Madani Saheb
 - quality: Good
   alias_name: Diya’ al-Rahman Madani
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1960
@@ -49,4 +49,4 @@ place_of_birth:
 - city: Taluqan City
   state_province: Takhar Province
   country: Afghanistan
-documents:
+documents: []

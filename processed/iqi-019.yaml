@@ -12,8 +12,8 @@ nationalities:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1957
@@ -24,4 +24,4 @@ place_of_birth:
   country: Iraq
 - city: Baghdad
   country: Iraq
-documents:
+documents: []

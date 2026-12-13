@@ -12,8 +12,8 @@ nationalities:
 - value: Rwanda
 designations:
 - values:
-  - 'FDLR-FOCA Subsector Commander '
-  - 'FDLR-FOCA Colonel '
+  - FDLR-FOCA Subsector Commander
+  - FDLR-FOCA Colonel
 list_type:
   value:
   - UN List
@@ -37,4 +37,4 @@ place_of_birth:
   country: Rwanda
 - city: Kinyinya, Kigali
   country: Rwanda
-documents:
+documents: []

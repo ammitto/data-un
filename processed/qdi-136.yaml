@@ -50,11 +50,11 @@ aliases:
   alias_name: Belaoua
 - quality: Low
   alias_name: Belaour
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1972-06-01'
 place_of_birth:
 - city: Ghardaia
   country: Algeria
-documents:
+documents: []

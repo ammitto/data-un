@@ -19,10 +19,10 @@ list_type:
 last_day_updated:
   value:
   - '2014-12-17'
-aliases:
-addresses:
-date_of_birth:
-place_of_birth:
+aliases: []
+addresses: []
+date_of_birth: []
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: A0009228

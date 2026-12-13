@@ -14,10 +14,10 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - 'First Deputy, Council of Ministers under the Taliban regime (1996-2001)  '
-  - 'Foreign Minister under the Taliban regime (1996-2001)  '
-  - 'Governor of Kandahar under the Taliban regime(1996-2001)  '
-  - 'Political Advisor of Mullah Mohammed Omar  '
+  - First Deputy, Council of Ministers under the Taliban regime (1996-2001)
+  - Foreign Minister under the Taliban regime (1996-2001)
+  - Governor of Kandahar under the Taliban regime(1996-2001)
+  - Political Advisor of Mullah Mohammed Omar
 list_type:
   value:
   - UN List
@@ -30,7 +30,7 @@ last_day_updated:
   - '2011-11-29'
   - '2026-03-10'
   - '2026-04-13'
-aliases:
+aliases: []
 addresses:
 - city: Kabul
   country: Afghanistan

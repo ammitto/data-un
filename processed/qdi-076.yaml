@@ -24,7 +24,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Mansour Thaer
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1972
@@ -33,4 +33,4 @@ date_of_birth:
 place_of_birth:
 - city: Baghdad
   country: Iraq
-documents:
+documents: []

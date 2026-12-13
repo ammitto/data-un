@@ -30,11 +30,11 @@ aliases:
   alias_name: '"MUKHTAR, Shaykh"'
 - quality: Good
   alias_name: '"ZUBEYR, Abu"'
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1977-07-10'
 place_of_birth:
 - city: Hargeysa
   country: Somalia
-documents:
+documents: []

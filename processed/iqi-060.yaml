@@ -14,11 +14,11 @@ list_type:
 aliases:
 - quality: Low
   alias_name: Chadian
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1946
 place_of_birth:
 - city: Baghdad
   country: Iraq
-documents:
+documents: []

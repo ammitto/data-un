@@ -12,9 +12,8 @@ nationalities:
 - value: na
 designations:
 - values:
-  - |-
-    Major-General and Commander of the Western Military Region for the
-    Sudanese Armed Forces (SAF)
+  - Major-General and Commander of the Western Military Region for the Sudanese Armed
+    Forces (SAF)
 list_type:
   value:
   - UN List
@@ -28,7 +27,7 @@ addresses:
 date_of_birth:
 - type_of_date: EXACT
   date: '1952-06-24'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: National Identification Number
   number: '4302'

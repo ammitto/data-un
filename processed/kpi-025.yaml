@@ -10,7 +10,7 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - "Tanchon Commercial\n                Bank official\n                "
+  - Tanchon Commercial Bank official
 list_type:
   value:
   - UN List
@@ -20,11 +20,11 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Kim Myong Gi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1972-05-25'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '563120630'

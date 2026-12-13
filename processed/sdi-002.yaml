@@ -14,7 +14,7 @@ nationalities:
 - value: Sudan
 designations:
 - values:
-  - 'formerly Member of the National Assembly of Sudan from Al-Waha district '
+  - formerly Member of the National Assembly of Sudan from Al-Waha district
   - formerly special adviser to the Ministry of Federal Affairs
   - Paramount Chief of the Mahamid Tribe in North Darfur
 list_type:
@@ -55,7 +55,7 @@ date_of_birth:
   date: '1964-01-01'
 - type_of_date: EXACT
   year: 1959
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: Diplomatic Passport D014433

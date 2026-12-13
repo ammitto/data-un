@@ -16,7 +16,7 @@ nationalities:
 - value: South Sudan
 designations:
 - values:
-  - 'Deputy Chief of General Staff for Logistics '
+  - Deputy Chief of General Staff for Logistics
   - Deputy Chief of Defence Staff and Inspector General of the Army
 list_type:
   value:
@@ -24,11 +24,11 @@ list_type:
 aliases:
 - quality: Good
   alias_name: Malek Ruben
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1960-01-01'
 place_of_birth:
 - city: Yei
   country: South Sudan
-documents:
+documents: []

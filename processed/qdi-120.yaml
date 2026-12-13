@@ -31,7 +31,7 @@ aliases:
   alias_name: Saeed Ahmed
 - quality: Good
   alias_name: Abdul Hakim Ali al-Hashem Murad
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1968-04-11'

@@ -18,7 +18,7 @@ nationalities:
 - value: Democratic Republic of the Congo
 designations:
 - values:
-  - 'FARDC General '
+  - FARDC General
 list_type:
   value:
   - UN List
@@ -36,6 +36,6 @@ addresses:
 - city: Kinshasa
   country: Democratic Republic of the Congo
   note: as of June 2016
-date_of_birth:
-place_of_birth:
-documents:
+date_of_birth: []
+place_of_birth: []
+documents: []

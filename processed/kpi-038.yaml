@@ -10,16 +10,16 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - 'Chairman of the Second Economic Committee (SEC) '
+  - Chairman of the Second Economic Committee (SEC)
 list_type:
   value:
   - UN List
 aliases:
 - quality: Good
   alias_name: Jo Chun Ryong
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1960-04-04'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

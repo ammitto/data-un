@@ -16,7 +16,7 @@ nationalities:
 - value: Rwanda
 designations:
 - values:
-  - 'FDLR-FOCA Commander '
+  - FDLR-FOCA Commander
   - FDLR-FOCA Lieutenant General
 list_type:
   value:
@@ -45,4 +45,4 @@ date_of_birth:
 place_of_birth:
 - state_province: Cellule Ferege, Gatumba sector, Kibilira commune, Gisenyi prefecture
   country: Rwanda
-documents:
+documents: []

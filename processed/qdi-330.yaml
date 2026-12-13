@@ -41,7 +41,7 @@ aliases:
   alias_name: Abu Abdalla al-Harbi
 - quality: Good
   alias_name: Azam A.R. Alsbhua
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1976-04-12'
