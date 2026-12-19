@@ -31,7 +31,7 @@ aliases:
   alias_name: Rostam Nuristani
 - quality: Low
   alias_name: Hanafi Sahib
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1963
@@ -39,4 +39,4 @@ place_of_birth:
 - city: Dara Kolum, Do Aab District
   state_province: Nuristan Province
   country: Afghanistan
-documents:
+documents: []

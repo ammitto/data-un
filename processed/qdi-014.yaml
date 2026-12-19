@@ -29,11 +29,11 @@ aliases:
   alias_name: Amr Al-Fatih Fathi
 - quality: Good
   alias_name: Tarek Anwar El Sayed Ahmad
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1963-03-15'
 place_of_birth:
 - city: Alexandria
   country: Egypt
-documents:
+documents: []

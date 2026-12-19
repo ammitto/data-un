@@ -39,11 +39,11 @@ aliases:
   alias_name: Abu Muamar
 - quality: Low
   alias_name: Mubarok
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1962-09-03'
 place_of_birth:
 - city: Makassar
   country: Indonesia
-documents:
+documents: []

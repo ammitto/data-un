@@ -13,9 +13,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Head of Bakhtar Information Agency (BIA) under the Taliban
-    regime
+  - Head of Bakhtar Information Agency (BIA) under the Taliban regime
 list_type:
   value:
   - UN List
@@ -26,8 +24,8 @@ last_day_updated:
   - '2011-11-29'
   - '2012-06-01'
   - '2013-12-31'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1966
@@ -38,4 +36,4 @@ place_of_birth:
 - city: Janda District
   state_province: Ghazni Province
   country: Afghanistan
-documents:
+documents: []

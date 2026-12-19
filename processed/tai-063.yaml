@@ -11,9 +11,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Mines and Industries under the Taliban
-    regime
+  - Deputy Minister of Mines and Industries under the Taliban regime
 list_type:
   value:
   - UN List
@@ -26,7 +24,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Muhammad Azami
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1968
@@ -34,4 +32,4 @@ place_of_birth:
 - city: Sayd Karam District
   state_province: Paktia Province
   country: Afghanistan
-documents:
+documents: []

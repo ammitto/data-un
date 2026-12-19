@@ -15,9 +15,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Minister of Haj and Religious Affairs under the Taliban
-    regime
+  - Minister of Haj and Religious Affairs under the Taliban regime
   - Education Minister under the Taliban regime
 list_type:
   value:
@@ -36,7 +34,7 @@ aliases:
   alias_name: Sayed Ghiasuddin Sayed Ghousuddin
 - quality: Good
   alias_name: Sayyed Ghayasudin
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1961
@@ -44,4 +42,4 @@ place_of_birth:
 - city: Kohistan District
   state_province: Faryab Province
   country: Afghanistan
-documents:
+documents: []

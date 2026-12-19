@@ -18,10 +18,10 @@ list_type:
 aliases:
 - quality: Low
   alias_name: TI LAPLI
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1982-06-11'
 place_of_birth:
 - country: Haiti
-documents:
+documents: []

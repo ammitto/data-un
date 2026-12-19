@@ -12,7 +12,7 @@ comments1: Finance chief of the Afghan Support Committee (ASC) (QDe.069). Al-Qai
   Apr. 2010 and May 2022. Son of Mohamed and Fatma Aribi INTERPOL-UN Security Council
   Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals
 nationalities:
-- value: Algeria
+- value: '["Algeria", "State of Palestine"]'
 list_type:
   value:
   - UN List
@@ -47,4 +47,4 @@ place_of_birth:
 - city: Rouiba
   state_province: Algiers
   country: Algeria
-documents:
+documents: []

@@ -12,9 +12,8 @@ comments1: |-
 designations:
 - values:
   - Brigadier-General
-  - |-
-    Former Deputy Chief of Armed Forces General Staff for Logistics and
-    Industrial Research
+  - Former Deputy Chief of Armed Forces General Staff for Logistics and Industrial
+    Research
   - Head of State Anti-Smuggling Headquarters
 list_type:
   value:
@@ -22,8 +21,8 @@ list_type:
 last_day_updated:
   value:
   - '2014-12-17'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1949-02-11'
@@ -38,4 +37,4 @@ place_of_birth:
   country: Iraq
 - city: Tehran
   country: Iran (Islamic Republic of)
-documents:
+documents: []

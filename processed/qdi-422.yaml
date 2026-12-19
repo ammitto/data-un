@@ -22,7 +22,7 @@ aliases:
   alias_name: Wali Adam Isah
 - quality: Low
   alias_name: Wali Adam Esah
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1968-07-10'
@@ -32,4 +32,4 @@ place_of_birth:
 - city: Bahawalpur
   state_province: Punjab Province
   country: Pakistan
-documents:
+documents: []

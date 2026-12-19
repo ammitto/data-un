@@ -22,10 +22,10 @@ designations:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1965-09-28'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

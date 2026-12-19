@@ -18,11 +18,11 @@ list_type:
 aliases:
 - quality: Low
   alias_name: IZO
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1997
 place_of_birth:
 - city: Port-au-Prince
   country: Haiti
-documents:
+documents: []

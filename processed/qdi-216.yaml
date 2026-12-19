@@ -27,7 +27,7 @@ aliases:
   alias_name: Toyib, Ibnu
 - quality: Good
   alias_name: Abu Fathi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1958

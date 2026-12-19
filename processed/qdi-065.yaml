@@ -30,10 +30,10 @@ aliases:
   alias_name: Es Sayed, Kader
 - quality: Good
   alias_name: Abdel Khader Mahmoud Mohamed el Sayed
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1962-12-26'
 place_of_birth:
 - country: Egypt
-documents:
+documents: []

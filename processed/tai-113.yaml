@@ -26,8 +26,8 @@ last_day_updated:
   - '2011-11-29'
   - '2013-04-22'
   - '2016-09-07'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1957

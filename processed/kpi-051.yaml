@@ -11,9 +11,8 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - "Vice Director of the Workers’ Party of Korea Propaganda and Agitation\nDepartment,
-    which controls all DPRK’s media and is used by the government to control\nthe
-    public "
+  - Vice Director of the Workers’ Party of Korea Propaganda and Agitation Department,
+    which controls all DPRK’s media and is used by the government to control the public
 list_type:
   value:
   - UN List
@@ -23,9 +22,9 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: RI Chae-Il
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1934
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

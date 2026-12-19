@@ -16,8 +16,8 @@ designations:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
-date_of_birth:
-place_of_birth:
-documents:
+aliases: []
+addresses: []
+date_of_birth: []
+place_of_birth: []
+documents: []

@@ -13,9 +13,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Commercial Attache, Taliban Embassy, Islamabad,
-    Pakistan
+  - Commercial Attache, Taliban Embassy, Islamabad, Pakistan
 list_type:
   value:
   - UN List
@@ -30,7 +28,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Nazirullah Aanafi Waliullah
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1962

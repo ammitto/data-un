@@ -36,11 +36,11 @@ aliases:
   alias_name: Chang Myong-Ho
 - quality: Good
   alias_name: Ra Kyong-Su
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1954-06-04'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '645120196'

@@ -65,7 +65,7 @@ date_of_birth:
   date: '1997-07-21'
 - type_of_date: EXACT
   year: 1993
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: AB850901

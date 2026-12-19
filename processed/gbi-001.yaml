@@ -24,11 +24,11 @@ list_type:
 aliases:
 - quality: Good
   alias_name: Papa Camará
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1964-05-11'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: AAID00437

@@ -27,7 +27,7 @@ aliases:
   alias_name: Muhammad Ashraf Manshah
 - quality: Good
   alias_name: Muhammad Ashraf Munsha
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1965-03-01'

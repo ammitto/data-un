@@ -9,9 +9,7 @@ listed_on: '2008-03-03'
 comments1: "[Old Reference # I.03.I.13]"
 designations:
 - values:
-  - |-
-    Director of Uranium Mining Operations at the Saghand Uranium
-    Mine
+  - Director of Uranium Mining Operations at the Saghand Uranium Mine
 list_type:
   value:
   - UN List
@@ -21,7 +19,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Ghasim Soleymani; Ghasem Sulaymani; Ghasem Solaymani
-addresses:
-date_of_birth:
-place_of_birth:
-documents:
+addresses: []
+date_of_birth: []
+place_of_birth: []
+documents: []

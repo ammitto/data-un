@@ -17,7 +17,7 @@ nationalities:
 - value: Uganda
 designations:
 - values:
-  - 'Commander of the Lord’s Resistance Army '
+  - Commander of the Lord’s Resistance Army
 list_type:
   value:
   - UN List
@@ -74,4 +74,4 @@ place_of_birth:
   country: Uganda
 - city: Atyak
   country: Uganda
-documents:
+documents: []

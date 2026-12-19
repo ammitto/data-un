@@ -13,7 +13,7 @@ nationalities:
 designations:
 - values:
   - Colonel
-  - 'Commander and military leader of Twirwaneho (CDe.011) '
+  - Commander and military leader of Twirwaneho (CDe.011)
 list_type:
   value:
   - UN List
@@ -31,4 +31,4 @@ place_of_birth:
 - city: Kalunyo Village, Kamombo Localities
   state_province: South Kivu
   country: Democratic Republic of the Congo
-documents:
+documents: []

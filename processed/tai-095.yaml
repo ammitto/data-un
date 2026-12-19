@@ -21,8 +21,8 @@ last_day_updated:
   - '2003-09-03'
   - '2007-09-21'
   - '2011-11-29'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1968
@@ -31,4 +31,4 @@ place_of_birth:
   country: Pakistan
 - state_province: Nimroz Province
   country: Afghanistan
-documents:
+documents: []

@@ -20,7 +20,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Abdul Aziz Mahsud
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1969
@@ -28,4 +28,4 @@ place_of_birth:
 - city: Sheykhan Village, Pirkowti Area, Orgun District
   state_province: Paktika Province
   country: Afghanistan
-documents:
+documents: []

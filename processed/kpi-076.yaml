@@ -12,7 +12,7 @@ nationalities:
 designations:
 - values:
   - Vice Chairman of the Workers’ Party of Korea (WPK) Central Military Commission
-  - 'Former Secretary of the Worker’s Party and Member of the Political Bureau '
+  - Former Secretary of the Worker’s Party and Member of the Political Bureau
   - Former Alternate Member of the Political Bureau of the Workers’ Party of Korea
     and First Vice Director of the Munitions Industry Department
 list_type:
@@ -32,5 +32,5 @@ addresses:
 date_of_birth:
 - type_of_date: EXACT
   year: 1948
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

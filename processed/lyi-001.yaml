@@ -12,9 +12,7 @@ comments1: |-
   status/location: deceased. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals
 designations:
 - values:
-  - |-
-    Head of the Liaison Office of the Revolutionary
-    Committees
+  - Head of the Liaison Office of the Revolutionary Committees
 list_type:
   value:
   - UN List
@@ -22,14 +20,14 @@ last_day_updated:
   value:
   - '2012-04-02'
   - '2015-03-26'
-aliases:
+aliases: []
 addresses:
 - country: Tunisia
   note: 'Believed status/location: jail in Tunisia.'
 date_of_birth:
 - type_of_date: EXACT
   date: '1950-07-01'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: B010574

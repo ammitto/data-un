@@ -28,7 +28,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Gud Mullah Mohammad Hassan
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1963
@@ -42,4 +42,4 @@ place_of_birth:
 - city: Charchino District
   state_province: Uruzgan Province
   country: Afghanistan
-documents:
+documents: []

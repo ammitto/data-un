@@ -24,11 +24,11 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Mohammad Ishaq Akhund born in 1963
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
 - city: Andar District
   state_province: Ghazni Province
   country: Afghanistan
-documents:
+documents: []

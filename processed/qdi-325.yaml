@@ -53,11 +53,11 @@ aliases:
   alias_name: Abu-Mohammad al-Adnani al-Shami
 - quality: Good
   alias_name: Hajj Ibrahim
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1977
 place_of_birth:
 - city: Binnish
   country: Syrian Arab Republic
-documents:
+documents: []

@@ -10,17 +10,17 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - "Department Director for Scientific Development at the National Aerospace\nDevelopment
-    Administration "
+  - Department Director for Scientific Development at the National Aerospace Development
+    Administration
 list_type:
   value:
   - UN List
 aliases:
 - quality: Good
   alias_name: Hyon Gwang Il
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1961-05-27'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

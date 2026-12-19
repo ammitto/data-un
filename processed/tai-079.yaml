@@ -13,9 +13,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Preventing Vice and Propagating Virtue under the Taliban
-    regime
+  - Deputy Minister of Preventing Vice and Propagating Virtue under the Taliban regime
 list_type:
   value:
   - UN List
@@ -25,12 +23,12 @@ last_day_updated:
   - '2007-07-18'
   - '2007-09-21'
   - '2011-11-29'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
 - city: Alingar District
   state_province: Laghman Province
   country: Afghanistan
-documents:
+documents: []

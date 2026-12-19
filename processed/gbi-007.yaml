@@ -25,11 +25,11 @@ list_type:
 aliases:
 - quality: Low
   alias_name: Namam
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1953-02-27'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: SA0002264

@@ -23,8 +23,8 @@ last_day_updated:
   - '2009-03-24'
   - '2011-11-29'
   - '2012-05-18'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1965
@@ -32,4 +32,4 @@ place_of_birth:
 - city: Awlyatak Village, Gardan Masjid Area, Chaki Wardak District
   state_province: Maidan Wardak Province
   country: Afghanistan
-documents:
+documents: []

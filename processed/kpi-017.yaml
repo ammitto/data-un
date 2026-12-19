@@ -11,9 +11,7 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Korea Mining Development Trading Corporation (KOMID)
-                    Representative
+  - Korea Mining Development Trading Corporation (KOMID) Representative
 list_type:
   value:
   - UN List
@@ -21,12 +19,12 @@ last_day_updated:
   value:
   - '2017-06-01'
   - '2022-07-26'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1957-02-20'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '563110024'

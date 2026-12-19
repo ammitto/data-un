@@ -12,9 +12,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    First Secretary, Taliban Consulate General, Karachi,
-    Pakistan
+  - First Secretary, Taliban Consulate General, Karachi, Pakistan
 list_type:
   value:
   - UN List
@@ -23,12 +21,12 @@ last_day_updated:
   - '2003-09-03'
   - '2007-09-21'
   - '2011-11-29'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1963
 place_of_birth:
 - state_province: Ghazni Province
   country: Afghanistan
-documents:
+documents: []

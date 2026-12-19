@@ -16,11 +16,11 @@ list_type:
 aliases:
 - quality: Good
   alias_name: Ayad Futayyih Al-Rawi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1953
 place_of_birth:
 - city: Ramadi
   country: Iraq
-documents:
+documents: []

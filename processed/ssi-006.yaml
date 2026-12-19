@@ -27,8 +27,8 @@ aliases:
   alias_name: Peter Gatdet
 - quality: Good
   alias_name: Peter Gatdeet Yaka
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

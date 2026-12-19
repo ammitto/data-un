@@ -13,12 +13,12 @@ nationalities:
 - value: Colombia
 designations:
 - values:
-  - 'Owner and manager of International Services Agency (A4SI) '
+  - Owner and manager of International Services Agency (A4SI)
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1973-01-02'
