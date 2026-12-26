@@ -20,9 +20,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Minister of Civil Aviation and Transportation under the Taliban
-    regime
+  - Minister of Civil Aviation and Transportation under the Taliban regime
 list_type:
   value:
   - UN List
@@ -43,7 +41,7 @@ aliases:
   alias_name: Akhtar Mohammad Mansoor
 - quality: Low
   alias_name: Naib Imam
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1960

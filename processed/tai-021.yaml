@@ -13,9 +13,7 @@ nationalities:
 designations:
 - values:
   - Minister of Urban Development under the Taliban regime
-  - |-
-    President of Central Bank (Da Afghanistan Bank) under the Taliban
-    regime
+  - President of Central Bank (Da Afghanistan Bank) under the Taliban regime
   - Head of Ariana Afghan Airlines under the Taliban regime
 list_type:
   value:
@@ -33,7 +31,7 @@ aliases:
   alias_name: Shahidwror
 - quality: Low
   alias_name: Akhund
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1953
@@ -43,4 +41,4 @@ place_of_birth:
 - city: Kadani village, Spin Boldak District
   state_province: Kandahar Province
   country: Afghanistan
-documents:
+documents: []

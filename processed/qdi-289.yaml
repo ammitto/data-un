@@ -39,13 +39,13 @@ aliases:
   alias_name: Aziz Cairo
 - quality: Low
   alias_name: Nangiali
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1981-02-05'
 - type_of_date: EXACT
   date: '1971-12-31'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: |2-

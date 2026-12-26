@@ -39,7 +39,7 @@ aliases:
   alias_name: Jallalouddin Haqqani
 - quality: Good
   alias_name: Jallalouddine Haqani
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1942
@@ -52,4 +52,4 @@ place_of_birth:
 - city: Neka District
   state_province: Paktika Province
   country: Afghanistan
-documents:
+documents: []

@@ -15,9 +15,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Governor of Zabol and Uruzgan Provinces under the Taliban
-    regime
+  - Governor of Zabol and Uruzgan Provinces under the Taliban regime
 list_type:
   value:
   - UN List
@@ -33,7 +31,7 @@ aliases:
   alias_name: Ahmad Jan Akhunzada
 - quality: Good
   alias_name: Ahmad Jan Akhund Zada
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
@@ -43,4 +41,4 @@ place_of_birth:
 - city: Zurmat District
   state_province: Paktia Province
   country: Afghanistan
-documents:
+documents: []

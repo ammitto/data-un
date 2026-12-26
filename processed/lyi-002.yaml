@@ -16,12 +16,12 @@ designations:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1946
 place_of_birth:
 - city: Houn
   country: Libya
-documents:
+documents: []

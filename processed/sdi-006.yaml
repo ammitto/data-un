@@ -13,12 +13,12 @@ nationalities:
 - value: Sudan
 designations:
 - values:
-  - 'Rapid Support Forces (RSF) Major General and Head of RSF Operations '
+  - Rapid Support Forces (RSF) Major General and Head of RSF Operations
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1966-01-01'

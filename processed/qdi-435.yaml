@@ -11,7 +11,7 @@ comments1: Spokesperson of the Islamic State in Iraq and the Levant - Khorasan (
 list_type:
   value:
   - UN List
-aliases:
+aliases: []
 addresses:
 - country: Afghanistan
 date_of_birth:
@@ -19,4 +19,4 @@ date_of_birth:
   year: 1985
 place_of_birth:
 - country: Afghanistan
-documents:
+documents: []

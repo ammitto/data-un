@@ -10,16 +10,14 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Korea Mining Development Trading Corporation (KOMID) External Affairs
-    Officer
+  - Korea Mining Development Trading Corporation (KOMID) External Affairs Officer
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1968-07-30'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

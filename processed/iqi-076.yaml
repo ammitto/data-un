@@ -17,9 +17,9 @@ aliases:
   alias_name: Dr. Adib Sha’ban
 - quality: Good
   alias_name: Adib Shaban
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1952
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

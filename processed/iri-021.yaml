@@ -16,12 +16,12 @@ list_type:
 last_day_updated:
   value:
   - '2014-12-17'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1950-02-19'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: E4710151

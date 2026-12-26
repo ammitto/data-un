@@ -23,11 +23,11 @@ aliases:
   alias_name: Omari
 - quality: Low
   alias_name: Mr Omari
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1949-06-06'
 place_of_birth:
 - city: Ariwara
   country: Democratic Republic of the Congo
-documents:
+documents: []

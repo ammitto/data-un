@@ -30,7 +30,7 @@ addresses:
 date_of_birth:
 - type_of_date: EXACT
   date: '1957-10-24'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '108210124'

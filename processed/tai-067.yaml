@@ -14,12 +14,8 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Public Health under the Taliban
-    regime
-  - |-
-    Deputy Minister of Foreign Affairs under the Taliban
-    regime
+  - Deputy Minister of Public Health under the Taliban regime
+  - Deputy Minister of Foreign Affairs under the Taliban regime
 list_type:
   value:
   - UN List
@@ -29,8 +25,8 @@ last_day_updated:
   - '2007-09-21'
   - '2011-11-29'
   - '2016-09-07'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1963
@@ -38,4 +34,4 @@ place_of_birth:
 - city: Qala-e-Abbas, Shah Mazar area, Baraki Barak District
   state_province: Logar Province
   country: Afghanistan
-documents:
+documents: []

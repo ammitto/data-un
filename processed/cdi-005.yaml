@@ -22,9 +22,9 @@ aliases:
   alias_name: Jérôme Kakwavu
 - quality: Low
   alias_name: Commandant Jérôme
-addresses:
-date_of_birth:
+addresses: []
+date_of_birth: []
 place_of_birth:
 - city: Goma
   country: Democratic Republic of the Congo
-documents:
+documents: []

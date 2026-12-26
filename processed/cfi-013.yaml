@@ -16,12 +16,11 @@ comments1: |-
   Martin Koumtamadji remains a threat to the peace, stability and security of the CAR. Photo available
   for inclusion in the INTERPOL-UN Security Council Special Notice. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals
 nationalities:
-- value: Chad
+- value: '["Chad", "Central African Republic", "Congo"]'
 designations:
 - values:
-  - |-
-    President and commander-in-chief of the Front Démocratique du Peuple
-                    Centrafricain (FDPC)
+  - President and commander-in-chief of the Front Démocratique du Peuple Centrafricain
+    (FDPC)
 list_type:
   value:
   - UN List

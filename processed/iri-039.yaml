@@ -25,7 +25,7 @@ aliases:
     Qasem Sulaymani; Kasim Soleimani; Kasim Sulaimani; Kasim Sulaymani
 - quality: Low
   alias_name: Haj Qasem; Haji Qassem; Sardar Soleimani
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1957-03-11'

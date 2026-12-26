@@ -15,16 +15,14 @@ nationalities:
 - value: Democratic Republic of the Congo
 designations:
 - values:
-  - |-
-    Commander-in-Chief, Nduma Defence of Congo, Mayi Mayi Sheka
-    group
+  - Commander-in-Chief, Nduma Defence of Congo, Mayi Mayi Sheka group
 list_type:
   value:
   - UN List
 last_day_updated:
   value:
   - '2020-08-19'
-aliases:
+aliases: []
 addresses:
 - city: Goma
   state_province: North Kivu
@@ -36,4 +34,4 @@ date_of_birth:
 place_of_birth:
 - state_province: Walikale in Walikale territory
   country: Democratic Republic of the Congo
-documents:
+documents: []

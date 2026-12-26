@@ -17,9 +17,8 @@ nationalities:
 - value: Yemen
 designations:
 - values:
-  - |-
-    (Former) Deputy Head of the Houthi National Security Bureau (NSB)
-                    (intelligence agency)
+  - "(Former) Deputy Head of the Houthi National Security Bureau (NSB) (intelligence
+    agency)"
 list_type:
   value:
   - UN List
@@ -36,4 +35,4 @@ date_of_birth:
 place_of_birth:
 - city: Al-Jawf
   country: Yemen
-documents:
+documents: []

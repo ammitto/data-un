@@ -23,7 +23,7 @@ aliases:
   alias_name: Santino Deng Wuol
 - quality: Good
   alias_name: Santino Deng Kuol
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1962-11-09'
@@ -32,4 +32,4 @@ place_of_birth:
   country: Sudan
 - city: Aweil
   country: South Sudan
-documents:
+documents: []

@@ -25,11 +25,11 @@ aliases:
   alias_name: Ali Salim
 - quality: Good
   alias_name: Abd Al-Aziz al-Masri
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1966-04-18'
 place_of_birth:
 - state_province: Beni-Suef
   country: Egypt
-documents:
+documents: []

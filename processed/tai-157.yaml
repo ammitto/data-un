@@ -30,7 +30,7 @@ aliases:
   alias_name: Fazal Rabi
 - quality: Good
   alias_name: Faisal Rabbi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1972
@@ -46,4 +46,4 @@ place_of_birth:
   country: Afghanistan
 - state_province: Kabul Province
   country: Afghanistan
-documents:
+documents: []

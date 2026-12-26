@@ -17,9 +17,8 @@ comments1: Gaye is a leader of the Front Populaire pour la Renaissance de Centra
   Special Notice. INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals
 designations:
 - values:
-  - |-
-    Rapporteur of the political coordination of the Front Populaire pour la
-    Renaissance de Centrafrique (FPRC)
+  - Rapporteur of the political coordination of the Front Populaire pour la Renaissance
+    de Centrafrique (FPRC)
 list_type:
   value:
   - UN List
@@ -41,7 +40,7 @@ date_of_birth:
   date: '1968-01-30'
 - type_of_date: EXACT
   date: '1969-01-30'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: Central African Republic number O00065772

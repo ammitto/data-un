@@ -17,8 +17,8 @@ nationalities:
 - value: Democratic Republic of the Congo
 designations:
 - values:
-  - 'DRC Armed Forces (FARDC) General, Commander of the 31st Brigade '
-  - 'FARDC Brigadier General '
+  - DRC Armed Forces (FARDC) General, Commander of the 31st Brigade
+  - FARDC Brigadier General
 list_type:
   value:
   - UN List
@@ -29,10 +29,10 @@ aliases:
   alias_name: Akili Muhindo
 - quality: Good
   alias_name: Muhindo Mundos
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1972-11-10'
 place_of_birth:
 - country: Democratic Republic of the Congo
-documents:
+documents: []

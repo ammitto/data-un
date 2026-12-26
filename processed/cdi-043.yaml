@@ -37,7 +37,7 @@ list_type:
 aliases:
 - quality: Good
   alias_name: YAKUTUMBA
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1970
@@ -46,4 +46,4 @@ date_of_birth:
 place_of_birth:
 - city: Lunbondja, Fizi Territory, South Kivu
   country: Democratic Republic of the Congo
-documents:
+documents: []

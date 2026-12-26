@@ -14,7 +14,7 @@ list_type:
 aliases:
 - quality: Good
   alias_name: Tariq Mikhail Aziz
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1936-07-01'

@@ -21,7 +21,7 @@ aliases:
   alias_name: Siregar, Parlin
 - quality: Good
   alias_name: Siregar, Saleh Parlindungan
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1957-04-25'
@@ -29,4 +29,4 @@ date_of_birth:
   date: '1967-04-25'
 place_of_birth:
 - country: Indonesia
-documents:
+documents: []

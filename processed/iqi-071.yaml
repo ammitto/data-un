@@ -11,11 +11,11 @@ nationalities:
 list_type:
   value:
   - UN List
-aliases:
+aliases: []
 addresses:
 - country: Iraq
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1974
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

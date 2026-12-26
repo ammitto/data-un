@@ -14,9 +14,7 @@ nationalities:
 - value: Yemen
 designations:
 - values:
-  - |-
-    Major General, Commander of the Houthi Air Force and Air Defense
-                    Forces
+  - Major General, Commander of the Houthi Air Force and Air Defense Forces
 list_type:
   value:
   - UN List
@@ -37,4 +35,4 @@ date_of_birth:
 place_of_birth:
 - city: Sana'a
   country: Yemen
-documents:
+documents: []

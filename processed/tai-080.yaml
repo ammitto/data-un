@@ -16,12 +16,9 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Preventing Vice and Propagating Virtue under the
-    Taliban regime
-  - |-
-    Secretary General of the Afghan Red Crescent Society (ARCS) under the
-    Taliban regime
+  - Deputy Minister of Preventing Vice and Propagating Virtue under the Taliban regime
+  - Secretary General of the Afghan Red Crescent Society (ARCS) under the Taliban
+    regime
 list_type:
   value:
   - UN List
@@ -40,7 +37,7 @@ aliases:
   alias_name: Asmatullah Asem
 - quality: Good
   alias_name: Sayed Esmatullah Asem
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1967
@@ -48,4 +45,4 @@ place_of_birth:
 - city: Qalayi Shaikh, Chaparhar District
   state_province: Nangarhar Province
   country: Afghanistan
-documents:
+documents: []

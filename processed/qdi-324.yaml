@@ -27,11 +27,11 @@ aliases:
   alias_name: Abdul Mohsen Abdullah Ibrahim Al-Sharikh
 - quality: Good
   alias_name: Sanafi al Nasr
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1985-07-13'
 place_of_birth:
 - city: Saqra
   country: Saudi Arabia
-documents:
+documents: []

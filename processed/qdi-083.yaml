@@ -21,7 +21,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Zakariya Essabar
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1977-04-03'

@@ -47,7 +47,7 @@ aliases:
   alias_name: Tariq
 - quality: Low
   alias_name: Hussain
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1977
@@ -55,4 +55,4 @@ place_of_birth:
 - city: Chak number 36/DNB, Rajkan, Madina Colony
   state_province: Bahawalpur District, Punjab Province
   country: Pakistan
-documents:
+documents: []

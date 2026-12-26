@@ -25,7 +25,7 @@ last_day_updated:
 aliases:
 - quality: Low
   alias_name: Abo Ghaith
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1965-12-14'

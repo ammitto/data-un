@@ -26,7 +26,7 @@ aliases:
   alias_name: Jules Mutebuzi
 - quality: Good
   alias_name: Colonel Mutebutsi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1964
@@ -34,4 +34,4 @@ place_of_birth:
 - city: Minembwe
   state_province: South Kivu
   country: Democratic Republic of the Congo
-documents:
+documents: []

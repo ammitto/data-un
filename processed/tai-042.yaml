@@ -12,9 +12,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Frontier Affairs under the Taliban
-    regime
+  - Deputy Minister of Frontier Affairs under the Taliban regime
 list_type:
   value:
   - UN List
@@ -27,7 +25,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Ibrahim Haqqani
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1958
@@ -35,4 +33,4 @@ place_of_birth:
 - city: Garda Saray
   state_province: Waza Zadran District, Paktia Province
   country: Afghanistan
-documents:
+documents: []

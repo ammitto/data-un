@@ -13,9 +13,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Vice-Minister of Work and Social Affairs under the Taliban
-    regime
+  - Vice-Minister of Work and Social Affairs under the Taliban regime
   - Mayor of Kabul City under the Taliban regime
 list_type:
   value:
@@ -32,7 +30,7 @@ aliases:
   alias_name: Sadudin Sayed
 - quality: Good
   alias_name: Sadruddin
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1968
@@ -42,4 +40,4 @@ place_of_birth:
 - city: Spin Boldak District
   state_province: Kandahar Province
   country: Afghanistan
-documents:
+documents: []

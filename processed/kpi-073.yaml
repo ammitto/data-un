@@ -22,9 +22,9 @@ aliases:
   alias_name: Pak Pong Nam
 - quality: Good
   alias_name: Pak Pong-nam
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1969-05-06'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []
