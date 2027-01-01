@@ -19,7 +19,7 @@ nationalities:
 - value: Somalia
 designations:
 - values:
-  - 'Previously in charge of Zakat; member of Shura of Al-Shabaab '
+  - Previously in charge of Zakat; member of Shura of Al-Shabaab
 list_type:
   value:
   - UN List
@@ -41,4 +41,4 @@ date_of_birth:
 place_of_birth:
 - state_province: Kismayo
   country: Somalia
-documents:
+documents: []

@@ -23,11 +23,11 @@ list_type:
 aliases:
 - quality: Low
   alias_name: N’Krumah
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1947-04-26'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: DA0002186

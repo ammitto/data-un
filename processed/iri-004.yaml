@@ -20,11 +20,11 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Ali Akbar Ahmedian
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1961
 place_of_birth:
 - city: Kerman
   country: Iran (Islamic Republic of)
-documents:
+documents: []

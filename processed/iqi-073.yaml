@@ -21,6 +21,6 @@ aliases:
 addresses:
 - city: Amman
   country: Jordan
-date_of_birth:
-place_of_birth:
-documents:
+date_of_birth: []
+place_of_birth: []
+documents: []

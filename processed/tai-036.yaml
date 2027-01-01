@@ -10,9 +10,8 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Head of the Information Department, Ministry of Foreign Affairs under the
-    Taliban regime
+  - Head of the Information Department, Ministry of Foreign Affairs under the Taliban
+    regime
 list_type:
   value:
   - UN List
@@ -22,12 +21,12 @@ last_day_updated:
   - '2007-07-09'
   - '2007-09-21'
   - '2011-11-29'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1969
 place_of_birth:
 - state_province: Ghazni Province
   country: Afghanistan
-documents:
+documents: []

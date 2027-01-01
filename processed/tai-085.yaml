@@ -13,9 +13,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Minister of Water and Electricity under the Taliban
-    regime
+  - Minister of Water and Electricity under the Taliban regime
 list_type:
   value:
   - UN List
@@ -29,7 +27,7 @@ aliases:
   alias_name: Haji Ahmad Jan
 - quality: Good
   alias_name: Ahmed Jan Akhund
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
@@ -38,4 +36,4 @@ place_of_birth:
 - city: Tirin Kot District
   state_province: Uruzgan Province
   country: Afghanistan
-documents:
+documents: []

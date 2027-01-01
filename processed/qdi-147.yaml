@@ -23,7 +23,7 @@ last_day_updated:
   - '2019-05-01'
   - '2022-11-08'
   - '2023-11-14'
-aliases:
+aliases: []
 addresses:
 - street: Via della Martinella 132
   city: Parma
@@ -35,4 +35,4 @@ date_of_birth:
 place_of_birth:
 - city: Kirkuk
   country: Iraq
-documents:
+documents: []

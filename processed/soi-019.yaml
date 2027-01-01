@@ -14,9 +14,8 @@ comments1: Listed pursuant to paragraph 8(a) of resolution 1844 (2008) as “Eng
   Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals
 designations:
 - values:
-  - |-
-    Founder and leader of Jaysh Ayman, an al-Shabaab unit conducting attacks
-                    and operations in Kenya and Somalia
+  - Founder and leader of Jaysh Ayman, an al-Shabaab unit conducting attacks and operations
+    in Kenya and Somalia
 list_type:
   value:
   - UN List
@@ -43,4 +42,4 @@ date_of_birth:
   year: 1983
 place_of_birth:
 - country: Kenya
-documents:
+documents: []

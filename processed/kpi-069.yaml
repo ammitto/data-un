@@ -18,11 +18,11 @@ list_type:
 aliases:
 - quality: Good
   alias_name: Ko Ch'o'l-man
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1967-09-30'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '472420180'

@@ -29,7 +29,7 @@ aliases:
   alias_name: Jan Agha Ahmadzai
 - quality: Good
   alias_name: Zahid Ahmadzai
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1971

@@ -25,7 +25,7 @@ aliases:
   alias_name: Abu Seif al-Jawi
 - quality: Low
   alias_name: Abu Seif
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1975-07-14'

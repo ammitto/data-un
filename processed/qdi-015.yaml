@@ -25,10 +25,10 @@ aliases:
   alias_name: Khalid Al-Shanqiti
 - quality: Good
   alias_name: Mafouz Walad Al-Walid
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1975-01-01'
 place_of_birth:
 - country: Mauritania
-documents:
+documents: []

@@ -11,10 +11,9 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Ri Yong Mu is a Vice Chairman of the State Affairs Commission, which
-    directs and guides all DPRK’s military, defence, and security-related affairs,
-    including acquisition and procurement
+  - Ri Yong Mu is a Vice Chairman of the State Affairs Commission, which directs and
+    guides all DPRK’s military, defence, and security-related affairs, including acquisition
+    and procurement
 list_type:
   value:
   - UN List
@@ -30,5 +29,5 @@ addresses:
 date_of_birth:
 - type_of_date: EXACT
   date: '1925-01-25'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

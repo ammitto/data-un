@@ -22,11 +22,11 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Salman Bulgarskiy
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1977-03-27'
 place_of_birth:
 - state_province: Naberezhnye Chelny, Republic of Tatarstan
   country: Russian Federation
-documents:
+documents: []

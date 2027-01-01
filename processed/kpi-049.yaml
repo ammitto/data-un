@@ -13,8 +13,8 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - "Vice Chairman of the Second Economic Committee, which oversees the\nproduction
-    of the DPRK’s ballistic missiles "
+  - Vice Chairman of the Second Economic Committee, which oversees the production
+    of the DPRK’s ballistic missiles
 list_type:
   value:
   - UN List
@@ -23,8 +23,8 @@ aliases:
   alias_name: Kang Myong Chol
 addresses:
 - country: Democratic People's Republic of Korea
-date_of_birth:
-place_of_birth:
+date_of_birth: []
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '290410121 '

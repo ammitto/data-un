@@ -15,9 +15,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Security (Intelligence) under the Taliban
-    regime
+  - Deputy Minister of Security (Intelligence) under the Taliban regime
 list_type:
   value:
   - UN List
@@ -33,11 +31,11 @@ aliases:
   alias_name: Ehsanullah Sarfadi
 - quality: Good
   alias_name: Ehsanullah Sarfida
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
 - city: Khatak village, Gelan District
   state_province: Ghazni Province
   country: Afghanistan
-documents:
+documents: []

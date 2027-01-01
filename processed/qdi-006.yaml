@@ -59,7 +59,7 @@ aliases:
   alias_name: Abu Fatma
 - quality: Low
   alias_name: Abu Mohammed
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1951-06-19'

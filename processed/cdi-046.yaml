@@ -14,8 +14,8 @@ nationalities:
 - value: Rwanda
 designations:
 - values:
-  - 'Brigadier General and Leader of the Democratic Forces for the Liberation of Rwanda
-    (FDLR) (CDe.005) '
+  - Brigadier General and Leader of the Democratic Forces for the Liberation of Rwanda
+    (FDLR) (CDe.005)
 list_type:
   value:
   - UN List
@@ -35,4 +35,4 @@ place_of_birth:
 - city: Rutsiro Commune
   state_province: Kibuye Prefecture
   country: Rwanda
-documents:
+documents: []

@@ -33,7 +33,7 @@ aliases:
   alias_name: Abou Abdellah
 - quality: Good
   alias_name: Abid Hammadou
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1958
@@ -41,4 +41,4 @@ place_of_birth:
 - city: Deb-Deb, Amenas
   state_province: Wilaya (province) of Illizi
   country: Algeria
-documents:
+documents: []

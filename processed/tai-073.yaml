@@ -15,12 +15,8 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Haj and Religious Affairs under the Taliban
-    regime
-  - |-
-    Deputy Minister of Higher Education under the Taliban
-    regime
+  - Deputy Minister of Haj and Religious Affairs under the Taliban regime
+  - Deputy Minister of Higher Education under the Taliban regime
 list_type:
   value:
   - UN List
@@ -35,7 +31,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Moslim Haqqani
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1965
@@ -43,4 +39,4 @@ place_of_birth:
 - city: Gawargan village, Pul-e-Khumri District
   state_province: Baghlan Province
   country: Afghanistan
-documents:
+documents: []

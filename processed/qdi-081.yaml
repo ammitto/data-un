@@ -46,7 +46,7 @@ aliases:
   alias_name: "'Umar Muhammad 'Abdallah Ba' Amar"
 - quality: Low
   alias_name: Ramzi Omar
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1972-05-01'

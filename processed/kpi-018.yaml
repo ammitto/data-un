@@ -13,7 +13,7 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - 'Tanchon Commercial Bank Representative in Syria '
+  - Tanchon Commercial Bank Representative in Syria
 list_type:
   value:
   - UN List
@@ -25,11 +25,11 @@ aliases:
   alias_name: Cho’n Myo’ng-kuk
 - quality: Good
   alias_name: Jon Yong Sang
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1976-10-18'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '4721202031'

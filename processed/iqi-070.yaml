@@ -11,7 +11,7 @@ nationalities:
 list_type:
   value:
   - UN List
-aliases:
+aliases: []
 addresses:
 - country: Iraq
 date_of_birth:
@@ -20,4 +20,4 @@ date_of_birth:
 place_of_birth:
 - city: Al-Dur
   country: Iraq
-documents:
+documents: []

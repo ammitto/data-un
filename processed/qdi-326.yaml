@@ -22,8 +22,8 @@ last_day_updated:
   value:
   - '2021-03-23'
   - '2021-11-15'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1960-11-17'

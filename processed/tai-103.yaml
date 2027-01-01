@@ -11,9 +11,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Governor of Wardak (Maidan) Province under the Taliban
-    regime
+  - Governor of Wardak (Maidan) Province under the Taliban regime
 list_type:
   value:
   - UN List
@@ -26,7 +24,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Pahlawan Shamsuddin
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1968
@@ -34,4 +32,4 @@ place_of_birth:
 - city: Keshim District
   state_province: Badakhshan Province
   country: Afghanistan
-documents:
+documents: []

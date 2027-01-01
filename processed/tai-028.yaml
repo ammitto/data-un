@@ -25,8 +25,8 @@ last_day_updated:
   - '2007-09-21'
   - '2011-11-29'
   - '2013-12-31'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1975
@@ -34,4 +34,4 @@ place_of_birth:
 - city: Spandeh (Espandi ‘Olya) village, Andar District
   state_province: Ghazni Province
   country: Afghanistan
-documents:
+documents: []

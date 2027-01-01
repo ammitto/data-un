@@ -10,10 +10,8 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Vice Director of the Organization and Guidance Department, which directs
-    key personnel appointments for the Workers’ Party of Korea and the DPRK’s
-    military
+  - Vice Director of the Organization and Guidance Department, which directs key personnel
+    appointments for the Workers’ Party of Korea and the DPRK’s military
 list_type:
   value:
   - UN List
@@ -28,5 +26,5 @@ date_of_birth:
   year: 1937
 - type_of_date: EXACT
   year: 1938
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

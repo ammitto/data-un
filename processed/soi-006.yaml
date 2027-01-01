@@ -44,5 +44,5 @@ date_of_birth:
   year: 1981
 - type_of_date: EXACT
   year: 1982
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

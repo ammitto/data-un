@@ -15,9 +15,7 @@ nationalities:
 designations:
 - values:
   - Mayor of Kunduz City
-  - |-
-    Acting, Governor of Kunduz Province under the Taliban
-    regime
+  - Acting, Governor of Kunduz Province under the Taliban regime
 list_type:
   value:
   - UN List
@@ -30,7 +28,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Nazar Mohammad
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1954
@@ -38,4 +36,4 @@ place_of_birth:
 - city: Malaghi Village, Kunduz District
   state_province: Kunduz Province
   country: Afghanistan
-documents:
+documents: []

@@ -14,10 +14,9 @@ nationalities:
 - value: Iran (Islamic Republic of)
 designations:
 - values:
-  - |-
-    Member of the IRGC-Qods Force operating under the direction of Qods
-    Force Commander, Major General Qasem Soleimani, who was designated by the UN Security
-    Council in resolution 1747 (2007)
+  - Member of the IRGC-Qods Force operating under the direction of Qods Force Commander,
+    Major General Qasem Soleimani, who was designated by the UN Security Council in
+    resolution 1747 (2007)
 list_type:
   value:
   - UN List
@@ -27,9 +26,9 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Azim Adhajani; Azim Agha-Jani
-addresses:
-date_of_birth:
-place_of_birth:
+addresses: []
+date_of_birth: []
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '6620505'

@@ -15,14 +15,12 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Chief Representative for the Korea Mining Development Trading
-    Corporation (KOMID)
+  - Chief Representative for the Korea Mining Development Trading Corporation (KOMID)
 list_type:
   value:
   - UN List
-aliases:
-addresses:
-date_of_birth:
-place_of_birth:
-documents:
+aliases: []
+addresses: []
+date_of_birth: []
+place_of_birth: []
+documents: []

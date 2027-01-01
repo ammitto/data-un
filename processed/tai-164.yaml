@@ -23,10 +23,10 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Qari Zakir
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
 - state_province: Kabul Province
   country: Afghanistan
-documents:
+documents: []

@@ -26,7 +26,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: IO Musoni
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1961-04-06'
@@ -35,4 +35,4 @@ date_of_birth:
 place_of_birth:
 - city: Mugambazi, Kigali
   country: Rwanda
-documents:
+documents: []

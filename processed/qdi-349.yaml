@@ -22,7 +22,7 @@ aliases:
   alias_name: Pak Zahra
 - quality: Low
   alias_name: Abu Zahra
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1975-04-05'

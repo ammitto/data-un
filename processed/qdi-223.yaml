@@ -49,7 +49,7 @@ aliases:
   alias_name: Muhammed El Besir
 - quality: Good
   alias_name: Merai Zoghbai
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1969-04-04'
@@ -60,4 +60,4 @@ date_of_birth:
 place_of_birth:
 - city: Bengasi
   country: Libya
-documents:
+documents: []

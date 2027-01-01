@@ -15,9 +15,7 @@ nationalities:
 - value: Yemen
 designations:
 - values:
-  - |-
-    Major General, Houthi Commander of Yemen's Naval and Coastal Defense
-                    Forces
+  - Major General, Houthi Commander of Yemen's Naval and Coastal Defense Forces
 list_type:
   value:
   - UN List
@@ -35,4 +33,4 @@ date_of_birth:
   year: 1988
 place_of_birth:
 - country: Yemen
-documents:
+documents: []

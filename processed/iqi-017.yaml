@@ -18,11 +18,11 @@ aliases:
   alias_name: Hassan Al-Tikriti
 - quality: Good
   alias_name: Hamid Raja-Shalah Hassum Al-Tikriti
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1950
 place_of_birth:
 - city: Bayji, Salah al-Din Governorate
   country: Iraq
-documents:
+documents: []

@@ -11,9 +11,7 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Former overseas Korea Unification Development Bank
-                    representative
+  - Former overseas Korea Unification Development Bank representative
 list_type:
   value:
   - UN List
@@ -26,9 +24,9 @@ aliases:
   alias_name: Ri Eun Song
 - quality: Good
   alias_name: Ri Un Song
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1969-07-22'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

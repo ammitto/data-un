@@ -13,9 +13,8 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Ri Song Hyok is an overseas representative for Koryo Bank and Koryo Credit
-                    Development Bank
+  - Ri Song Hyok is an overseas representative for Koryo Bank and Koryo Credit Development
+    Bank
 list_type:
   value:
   - UN List
@@ -25,11 +24,11 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Li Cheng He
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1965-03-19'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '654234735'

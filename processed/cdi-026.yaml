@@ -32,7 +32,7 @@ aliases:
   alias_name: Izabayo Deo
 - quality: Good
   alias_name: Jules Mateso Mlamba
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1966-01-01'
@@ -44,4 +44,4 @@ place_of_birth:
 - city: Mugusa
   state_province: Butare
   country: Rwanda
-documents:
+documents: []

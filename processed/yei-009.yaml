@@ -15,11 +15,11 @@ nationalities:
 - value: Yemen
 designations:
 - values:
-  - 'Commander of the Houthi’s Fifth Military Region '
+  - Commander of the Houthi’s Fifth Military Region
 list_type:
   value:
   - UN List
-aliases:
+aliases: []
 addresses:
 - country: Yemen
 date_of_birth:
@@ -28,4 +28,4 @@ date_of_birth:
 place_of_birth:
 - state_province: Muhatta Directorate, Hajjah Province
   country: Yemen
-documents:
+documents: []

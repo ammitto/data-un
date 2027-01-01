@@ -9,17 +9,16 @@ listed_on: '2007-03-24'
 comments1: "[Old Reference # I.47.C.8]"
 designations:
 - values:
-  - |-
-    Chairman and Managing Director of Bank Sepah, which provides support
-    for the AIO and subordinates, including SHIG and SBIG, both of which were designated
-    under resolution 1737 (2006).
+  - Chairman and Managing Director of Bank Sepah, which provides support for the AIO
+    and subordinates, including SHIG and SBIG, both of which were designated under
+    resolution 1737 (2006).
 list_type:
   value:
   - UN List
 last_day_updated:
   value:
   - '2014-12-17'
-aliases:
+aliases: []
 addresses:
 - street: 33 Hormozan Building, Pirozan St., Sharak Ghods
   city: Tehran
@@ -27,5 +26,5 @@ addresses:
 date_of_birth:
 - type_of_date: EXACT
   date: '1956-08-11'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

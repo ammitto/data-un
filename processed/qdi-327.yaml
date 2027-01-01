@@ -51,7 +51,7 @@ aliases:
   alias_name: Abdelrahman Mouhamad Zafir al Dabissi Juhani
 - quality: Low
   alias_name: Abou Wafa al Saoudi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1971-12-04'

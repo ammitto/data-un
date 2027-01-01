@@ -9,9 +9,7 @@ listed_on: '2008-03-03'
 comments1: "[Old Reference # I.03.I.12]"
 designations:
 - values:
-  - |-
-    Designated for involvement in enrichment work at
-    Natanz.
+  - Designated for involvement in enrichment work at Natanz.
 list_type:
   value:
   - UN List
@@ -21,7 +19,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Abas Rashidi; Abbas Rashedi; Abas Rashedi
-addresses:
-date_of_birth:
-place_of_birth:
-documents:
+addresses: []
+date_of_birth: []
+place_of_birth: []
+documents: []

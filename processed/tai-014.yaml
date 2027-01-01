@@ -11,9 +11,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Civil Aviation and Tourism under the Taliban
-    regime
+  - Deputy Minister of Civil Aviation and Tourism under the Taliban regime
 list_type:
   value:
   - UN List
@@ -27,7 +25,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Abu Turab
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1968
@@ -35,4 +33,4 @@ place_of_birth:
 - city: Arghandab District
   state_province: Kandahar Province
   country: Afghanistan
-documents:
+documents: []

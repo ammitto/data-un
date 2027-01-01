@@ -17,10 +17,10 @@ list_type:
 aliases:
 - quality: Good
   alias_name: Abdul Samad
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1970
 place_of_birth:
 - country: Afghanistan
-documents:
+documents: []

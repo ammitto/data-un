@@ -17,10 +17,10 @@ designations:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
-date_of_birth:
-place_of_birth:
+aliases: []
+addresses: []
+date_of_birth: []
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '654110043'

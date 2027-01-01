@@ -12,9 +12,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Head of Dar-ul-Efta (Fatwa Department) of Supreme Court under the
-    Taliban regime
+  - Head of Dar-ul-Efta (Fatwa Department) of Supreme Court under the Taliban regime
 list_type:
   value:
   - UN List
@@ -26,7 +24,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Sanani
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1923
@@ -34,4 +32,4 @@ place_of_birth:
 - city: Dai Chopan District
   state_province: Zabul Province
   country: Afghanistan
-documents:
+documents: []

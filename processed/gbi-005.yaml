@@ -31,7 +31,7 @@ list_type:
 aliases:
 - quality: Good
   alias_name: António Indjai
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1955-01-20'

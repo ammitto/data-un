@@ -13,7 +13,7 @@ nationalities:
 - value: Rwanda
 designations:
 - values:
-  - 'FDLR-FOCA “SONOKI” Sector Commander '
+  - FDLR-FOCA “SONOKI” Sector Commander
   - FDLR-FOCA Brigadier General
 list_type:
   value:
@@ -44,4 +44,4 @@ place_of_birth:
 - city: Gaseke
   state_province: Gisenyi Province
   country: Rwanda
-documents:
+documents: []

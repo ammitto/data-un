@@ -15,9 +15,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Civil Aviation under the Taliban
-    regime
+  - Deputy Minister of Civil Aviation under the Taliban regime
 list_type:
   value:
   - UN List
@@ -63,7 +61,7 @@ aliases:
   alias_name: Gul Mohammad Kamran
 - quality: Good
   alias_name: Mawlawi Gul Mohammad
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1975
@@ -83,4 +81,4 @@ place_of_birth:
 - city: De Luy Wiyalah village, Garmsir District
   state_province: Helmand Province
   country: Afghanistan
-documents:
+documents: []

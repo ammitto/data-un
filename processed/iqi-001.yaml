@@ -15,11 +15,11 @@ list_type:
 aliases:
 - quality: Low
   alias_name: Abu Ali
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1937-04-28'
 place_of_birth:
 - city: al-Awja, near Tikrit
   country: Iraq
-documents:
+documents: []

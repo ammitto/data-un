@@ -26,7 +26,7 @@ aliases:
   alias_name: Yasin, Abdul Rahman Said
 - quality: Good
   alias_name: Yasin, Aboud
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1960-04-10'

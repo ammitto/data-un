@@ -14,9 +14,8 @@ nationalities:
 designations:
 - values:
   - Governor of Khost Province under the Taliban regime
-  - |-
-    Governor General of Paktia, Paktika, Khost and Ghazni Provinces under
-    the Taliban regime
+  - Governor General of Paktia, Paktika, Khost and Ghazni Provinces under the Taliban
+    regime
 list_type:
   value:
   - UN List
@@ -26,8 +25,8 @@ last_day_updated:
   - '2007-09-21'
   - '2011-11-29'
   - '2013-12-31'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1948
@@ -35,4 +34,4 @@ place_of_birth:
 - city: Tirin Kot District
   state_province: Uruzgan Province
   country: Afghanistan
-documents:
+documents: []

@@ -23,5 +23,5 @@ addresses:
 - country: Democratic People's Republic of Korea
 date_of_birth:
 - type_of_date: BETWEEN
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

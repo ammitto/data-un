@@ -33,7 +33,7 @@ aliases:
   alias_name: Mohammad Shafiq Ahmadi
 - quality: Good
   alias_name: Mullah Shafiqullah
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
@@ -43,4 +43,4 @@ place_of_birth:
 - city: Marghi village, Nawa District
   state_province: Ghazni Province
   country: Afghanistan
-documents:
+documents: []

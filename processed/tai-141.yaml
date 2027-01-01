@@ -13,9 +13,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Consul General, Taliban Consulate General, Quetta,
-    Pakistan
+  - Consul General, Taliban Consulate General, Quetta, Pakistan
 list_type:
   value:
   - UN List
@@ -29,7 +27,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: al-Hammad
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1972

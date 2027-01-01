@@ -12,9 +12,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Third Secretary, Taliban Consulate General, Karachi,
-    Pakistan
+  - Third Secretary, Taliban Consulate General, Karachi, Pakistan
 list_type:
   value:
   - UN List
@@ -24,8 +22,8 @@ last_day_updated:
   - '2006-07-25'
   - '2007-09-21'
   - '2011-11-29'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1965-03-29'

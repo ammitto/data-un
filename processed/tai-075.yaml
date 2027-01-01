@@ -25,12 +25,12 @@ last_day_updated:
   - '2011-11-29'
   - '2013-12-31'
   - '2014-05-16'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
 - city: Zardalu Darra village, Kalafgan District
   state_province: Takhar Province
   country: Afghanistan
-documents:
+documents: []

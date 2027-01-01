@@ -21,7 +21,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Chang-Su Han
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1969-11-07'

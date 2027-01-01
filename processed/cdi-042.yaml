@@ -27,8 +27,8 @@ nationalities:
 - value: Uganda
 designations:
 - values:
-  - 'Allied Democratic Forces (ADF) senior leader for operations/organization/support,
-    and also communication and propaganda '
+  - Allied Democratic Forces (ADF) senior leader for operations/organization/support,
+    and also communication and propaganda
 list_type:
   value:
   - UN List
@@ -67,4 +67,4 @@ date_of_birth:
 place_of_birth:
 - city: Kampala
   country: Uganda
-documents:
+documents: []

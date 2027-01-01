@@ -21,11 +21,11 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Ju Hyok
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1986-11-22'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '836420186'

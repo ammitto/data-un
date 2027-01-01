@@ -9,19 +9,17 @@ listed_on: '2008-03-03'
 comments1: "[Old Reference # I.03.I.5]"
 designations:
 - values:
-  - |-
-    Designated for involvement in making centrifuge
-    components.
+  - Designated for involvement in making centrifuge components.
 list_type:
   value:
   - UN List
 last_day_updated:
   value:
   - '2014-12-17'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1959-06-07'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

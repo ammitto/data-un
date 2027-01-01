@@ -17,12 +17,12 @@ comments1: Graduated secondary school humanités sociales in Mpofi; joined the a
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1980-03-13'
 place_of_birth:
 - state_province: Kigoma, Walikale
   country: Democratic Republic of the Congo
-documents:
+documents: []

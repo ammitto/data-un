@@ -13,12 +13,8 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy (Cultural) Minister of Information and Culture under the Taliban
-    regime
-  - |-
-    Head of Consular Department of Ministry of Foreign Affairs under the
-    Taliban regime
+  - Deputy (Cultural) Minister of Information and Culture under the Taliban regime
+  - Head of Consular Department of Ministry of Foreign Affairs under the Taliban regime
 list_type:
   value:
   - UN List
@@ -31,11 +27,11 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Hottak Sahib
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1957
 place_of_birth:
 - state_province: Ghazni Province
   country: Afghanistan
-documents:
+documents: []

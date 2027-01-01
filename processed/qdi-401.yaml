@@ -26,7 +26,7 @@ aliases:
   alias_name: Ghalib Abdallah Ali al-Zaydi
 - quality: Low
   alias_name: Ghalib al Zaydi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1975
@@ -36,4 +36,4 @@ place_of_birth:
 - city: Raqqah Region
   state_province: Marib Governorate
   country: Yemen
-documents:
+documents: []

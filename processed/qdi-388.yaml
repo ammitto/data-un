@@ -17,7 +17,7 @@ list_type:
 last_day_updated:
   value:
   - '2021-11-15'
-aliases:
+aliases: []
 addresses:
 - country: Syrian Arab Republic
   note: as at Sep. 2015
@@ -27,4 +27,4 @@ date_of_birth:
 place_of_birth:
 - city: Bourg la Reine
   country: France
-documents:
+documents: []

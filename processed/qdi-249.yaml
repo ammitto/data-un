@@ -28,7 +28,7 @@ aliases:
   alias_name: Yahia Abou Ammar
 - quality: Good
   alias_name: Abou Ala
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1967-01-01'
@@ -36,4 +36,4 @@ place_of_birth:
 - city: M’Hamid
   state_province: Wilaya (province) of Sidi Bel Abbes
   country: Algeria
-documents:
+documents: []

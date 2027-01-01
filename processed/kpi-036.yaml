@@ -14,7 +14,7 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - 'Former DPRK Ambassador to Burma '
+  - Former DPRK Ambassador to Burma
   - KOMID facilitator
 list_type:
   value:
@@ -23,13 +23,13 @@ last_day_updated:
   value:
   - '2022-07-26'
   - '2023-08-16'
-aliases:
+aliases: []
 addresses:
 - country: Myanmar
 date_of_birth:
 - type_of_date: EXACT
   date: '1955-05-08'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '472310082'

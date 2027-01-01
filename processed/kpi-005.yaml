@@ -13,14 +13,12 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - |-
-    Director of Korea Ryongaksan General Trading
-    Corporation
+  - Director of Korea Ryongaksan General Trading Corporation
 list_type:
   value:
   - UN List
-aliases:
-addresses:
-date_of_birth:
-place_of_birth:
-documents:
+aliases: []
+addresses: []
+date_of_birth: []
+place_of_birth: []
+documents: []

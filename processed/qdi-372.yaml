@@ -18,7 +18,7 @@ last_day_updated:
   value:
   - '2020-11-24'
   - '2025-08-22'
-aliases:
+aliases: []
 addresses:
 - country: Afghanistan
   note: Kunar and Nuristan provinces and border areas of Zebok district, Badakhshan
@@ -33,4 +33,4 @@ place_of_birth:
   country: Tajikistan
 - city: Dushanbe
   country: Tajikistan
-documents:
+documents: []

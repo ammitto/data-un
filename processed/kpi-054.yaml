@@ -13,16 +13,16 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - 'Representative for Ilsim International Bank '
+  - Representative for Ilsim International Bank
 list_type:
   value:
   - UN List
 aliases:
 - quality: Good
   alias_name: Ch’oe Ch’un-yo’ng
-addresses:
-date_of_birth:
-place_of_birth:
+addresses: []
+date_of_birth: []
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '654410078 '

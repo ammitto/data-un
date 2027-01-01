@@ -9,14 +9,13 @@ listed_on: '2006-12-23'
 comments1: "[Old Reference # I.37.C.5]"
 designations:
 - values:
-  - |-
-    Technical Adviser to the AEOI in charge of managing the production of
-    valves for centrifuges.
+  - Technical Adviser to the AEOI in charge of managing the production of valves for
+    centrifuges.
 list_type:
   value:
   - UN List
-aliases:
-addresses:
-date_of_birth:
-place_of_birth:
-documents:
+aliases: []
+addresses: []
+date_of_birth: []
+place_of_birth: []
+documents: []

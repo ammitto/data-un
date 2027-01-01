@@ -15,9 +15,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Communication under the Taliban
-    regime
+  - Deputy Minister of Communication under the Taliban regime
 list_type:
   value:
   - UN List
@@ -34,7 +32,7 @@ aliases:
   alias_name: Allah Dad Tayyab
 - quality: Good
   alias_name: Allah Dad Tabeeb
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1963
@@ -45,4 +43,4 @@ place_of_birth:
 - city: Nesh District
   state_province: Uruzgan Province
   country: Afghanistan
-documents:
+documents: []

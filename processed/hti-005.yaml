@@ -15,7 +15,7 @@ designations:
 list_type:
   value:
   - UN List
-aliases:
+aliases: []
 addresses:
 - city: 64, Soisson, Tabarre 49, Port-au-Prince
   country: Haiti

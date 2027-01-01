@@ -30,7 +30,7 @@ aliases:
   alias_name: Handalah
 - quality: Low
   alias_name: Abu-Rayhanah al-'Ansari al-Jeddawi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1973-01-04'

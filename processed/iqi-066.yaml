@@ -13,12 +13,12 @@ nationalities:
 list_type:
   value:
   - UN List
-aliases:
+aliases: []
 addresses:
 - city: Geneva
   country: Switzerland
 date_of_birth:
 - type_of_date: EXACT
   date: '1986-12-03'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

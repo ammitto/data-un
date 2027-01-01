@@ -34,10 +34,10 @@ aliases:
   alias_name: Mullah Taha
 - quality: Low
   alias_name: Mullah Khuwayt
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: BETWEEN
 place_of_birth:
 - city: Tall 'Afar
   country: Iraq
-documents:
+documents: []

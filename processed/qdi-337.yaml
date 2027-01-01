@@ -37,7 +37,7 @@ aliases:
   alias_name: Abu Maria al-Qatani
 - quality: Low
   alias_name: ABU UMAR
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1976-06-01'
@@ -49,4 +49,4 @@ place_of_birth:
   country: Iraq
 - state_province: Hararah, Ninawa Province
   country: Iraq
-documents:
+documents: []

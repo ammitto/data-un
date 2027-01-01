@@ -26,11 +26,11 @@ aliases:
   alias_name: Al-Masri, Abu Mohamed
 - quality: Low
   alias_name: Saleh
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1963-06-06'
 place_of_birth:
 - city: Gharbia
   country: Egypt
-documents:
+documents: []

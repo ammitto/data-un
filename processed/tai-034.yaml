@@ -16,9 +16,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Deputy Minister of Foreign Affairs under the Taliban
-    regime
+  - Deputy Minister of Foreign Affairs under the Taliban regime
 list_type:
   value:
   - UN List
@@ -43,7 +41,7 @@ aliases:
   alias_name: Abdul Jalil Haqqani
 - quality: Low
   alias_name: Nazar Jan
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1963

@@ -12,17 +12,16 @@ comments1: |-
 designations:
 - values:
   - Lieutenant General
-  - |-
-    Rector of Malek Ashtar University of Defence Technology (chemistry
-    department, affiliated to MODAFL, has conducted experiments on beryllium).
+  - Rector of Malek Ashtar University of Defence Technology (chemistry department,
+    affiliated to MODAFL, has conducted experiments on beryllium).
 list_type:
   value:
   - UN List
 last_day_updated:
   value:
   - '2014-12-17'
-aliases:
-addresses:
-date_of_birth:
-place_of_birth:
-documents:
+aliases: []
+addresses: []
+date_of_birth: []
+place_of_birth: []
+documents: []

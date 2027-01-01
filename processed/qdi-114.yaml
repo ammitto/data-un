@@ -25,7 +25,7 @@ aliases:
   alias_name: Kipli Sali
 - quality: Good
   alias_name: Julkipli Salim
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1967-06-20'
@@ -33,4 +33,4 @@ place_of_birth:
 - city: Tulay
   state_province: Jolo Sulu
   country: Philippines
-documents:
+documents: []

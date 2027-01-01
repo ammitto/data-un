@@ -15,7 +15,7 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - Former Member of the Workers’ Party of Korea Central Military             Commission
+  - Former Member of the Workers’ Party of Korea Central Military Commission
 list_type:
   value:
   - UN List
@@ -32,5 +32,5 @@ addresses:
 date_of_birth:
 - type_of_date: EXACT
   year: 1949
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

@@ -46,7 +46,7 @@ aliases:
   alias_name: MUHANNAD SALEM
 - quality: Low
   alias_name: ABU KHALED AL-SAN’ANI
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1963-04-11'
@@ -55,4 +55,4 @@ date_of_birth:
 place_of_birth:
 - state_province: Monufia Governate
   country: Egypt
-documents:
+documents: []

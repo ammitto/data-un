@@ -12,12 +12,12 @@ nationalities:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1924
 place_of_birth:
 - city: Sulaymaniyah
   country: Iraq
-documents:
+documents: []

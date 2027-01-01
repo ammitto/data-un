@@ -29,5 +29,5 @@ addresses:
 date_of_birth:
 - type_of_date: EXACT
   date: '1944-10-13'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

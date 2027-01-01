@@ -21,7 +21,7 @@ nationalities:
 - value: Central African Republic
 designations:
 - values:
-  - 'Founder and leader of the Unité pour la Paix en Centrafrique (UPC) '
+  - Founder and leader of the Unité pour la Paix en Centrafrique (UPC)
 list_type:
   value:
   - UN List
@@ -36,7 +36,7 @@ aliases:
   alias_name: Ali Darrassa
 - quality: Low
   alias_name: Général Ali Darassa
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1978-09-22'

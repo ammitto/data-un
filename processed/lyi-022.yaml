@@ -30,10 +30,10 @@ aliases:
   alias_name: Abdrazzak
 - quality: Low
   alias_name: Fitwi Esmail Abdelrazak
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
 place_of_birth:
 - city: Massaua
   country: Eritrea
-documents:
+documents: []

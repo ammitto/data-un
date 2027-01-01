@@ -36,9 +36,9 @@ aliases:
   alias_name: LE POÈTE
 - quality: Low
   alias_name: ADONIA
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1964
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

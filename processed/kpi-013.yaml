@@ -12,8 +12,8 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - 'Former Director of the Second Academy of Natural Sciences (SANS) '
-  - 'Former head of the DPRK’s long-range missile program '
+  - Former Director of the Second Academy of Natural Sciences (SANS)
+  - Former head of the DPRK’s long-range missile program
 list_type:
   value:
   - UN List
@@ -31,5 +31,5 @@ addresses:
 date_of_birth:
 - type_of_date: EXACT
   date: '1954-10-12'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

@@ -14,9 +14,8 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Director of the Information and Culture Department in Kandahar
-    Province under the Taliban regime
+  - Director of the Information and Culture Department in Kandahar Province under
+    the Taliban regime
   - Spokesperson of the Taliban regime
 list_type:
   value:
@@ -31,7 +30,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Abdul Haq son of M. Anwar Khan (عبد الحق ولد محمد انور خان)
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1973

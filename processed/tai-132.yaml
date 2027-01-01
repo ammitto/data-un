@@ -12,9 +12,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    Consul General, Taliban Consulate General, Peshawar,
-    Pakistan
+  - Consul General, Taliban Consulate General, Peshawar, Pakistan
 list_type:
   value:
   - UN List
@@ -28,7 +26,7 @@ last_day_updated:
 aliases:
 - quality: Low
   alias_name: Najib Ullah
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1958

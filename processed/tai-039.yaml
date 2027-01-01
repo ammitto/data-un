@@ -12,9 +12,7 @@ nationalities:
 - value: Afghanistan
 designations:
 - values:
-  - |-
-    UN Department, Ministry of Foreign Affairs under the Taliban
-    regime
+  - UN Department, Ministry of Foreign Affairs under the Taliban regime
 list_type:
   value:
   - UN List
@@ -24,8 +22,8 @@ last_day_updated:
   - '2007-09-21'
   - '2011-11-29'
   - '2012-05-18'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1960
@@ -36,4 +34,4 @@ place_of_birth:
 - city: Sharana District
   state_province: Paktia Province
   country: Afghanistan
-documents:
+documents: []

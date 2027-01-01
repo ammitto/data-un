@@ -17,11 +17,11 @@ aliases:
   alias_name: Abu Brays
 - quality: Low
   alias_name: Abu Ahmad
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1942
 place_of_birth:
 - city: al-Dur
   country: Iraq
-documents:
+documents: []

@@ -14,8 +14,8 @@ nationalities:
 - value: Rwanda
 designations:
 - values:
-  - 'FDLR-FOCA Chief of Staff '
-  - 'FDLR-FOCA Interim Deputy Commander '
+  - FDLR-FOCA Chief of Staff
+  - FDLR-FOCA Interim Deputy Commander
 list_type:
   value:
   - UN List
@@ -41,4 +41,4 @@ date_of_birth:
 place_of_birth:
 - city: Kigali
   country: Rwanda
-documents:
+documents: []

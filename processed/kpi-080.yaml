@@ -16,11 +16,11 @@ aliases:
   alias_name: Neil Tsang
 - quality: Good
   alias_name: Yun Yuan Tsang
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1957-10-20'
-place_of_birth:
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '302001581'

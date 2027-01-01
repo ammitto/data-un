@@ -30,7 +30,7 @@ aliases:
   alias_name: Abu Jabal
 - quality: Low
   alias_name: Abu-Jabal
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1984-12-17'

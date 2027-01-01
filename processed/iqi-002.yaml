@@ -13,8 +13,8 @@ nationalities:
 list_type:
   value:
   - UN List
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1965
@@ -23,4 +23,4 @@ date_of_birth:
 place_of_birth:
 - city: Baghdad
   country: Iraq
-documents:
+documents: []

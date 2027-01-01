@@ -31,9 +31,9 @@ aliases:
   alias_name: Abd al-Khaliq al-Huthi
 - quality: Low
   alias_name: Abu-Yunus
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1984
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

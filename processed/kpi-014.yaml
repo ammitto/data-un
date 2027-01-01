@@ -11,17 +11,17 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - 'Tanchon Commercial Bank Representative '
+  - Tanchon Commercial Bank Representative
 list_type:
   value:
   - UN List
 last_day_updated:
   value:
   - '2017-06-01'
-aliases:
-addresses:
-date_of_birth:
-place_of_birth:
+aliases: []
+addresses: []
+date_of_birth: []
+place_of_birth: []
 documents:
 - type_of_document: Passport
   number: '472320665 '

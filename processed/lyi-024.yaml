@@ -30,7 +30,7 @@ aliases:
   alias_name: The Doctor
 - quality: Low
   alias_name: Al-Grein
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1983-01-19'

@@ -27,7 +27,7 @@ last_day_updated:
 aliases:
 - quality: Good
   alias_name: Abdullah Jan Agha
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: APPROXIMATELY
   year: 1958
@@ -37,4 +37,4 @@ place_of_birth:
 - city: Tirin Kot city
   state_province: Uruzgan Province
   country: Afghanistan
-documents:
+documents: []

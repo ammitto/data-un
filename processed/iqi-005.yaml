@@ -16,11 +16,11 @@ list_type:
 aliases:
 - quality: Low
   alias_name: Al-Kimawi
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1943
 place_of_birth:
 - city: al-Awja, near Tikrit
   country: Iraq
-documents:
+documents: []

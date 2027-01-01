@@ -13,7 +13,7 @@ nationalities:
 - value: Democratic People's Republic of Korea
 designations:
 - values:
-  - 'Tanchon Commercial Bank Representative in Syria '
+  - Tanchon Commercial Bank Representative in Syria
 list_type:
   value:
   - UN List
@@ -25,9 +25,9 @@ aliases:
   alias_name: Jang Pom Su
 - quality: Good
   alias_name: Jang Hyon U
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1957-04-15'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

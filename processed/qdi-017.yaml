@@ -28,10 +28,10 @@ aliases:
   alias_name: Shahata Thirwat
 - quality: Good
   alias_name: Tharwat Salah Shihata Ali
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1960-06-29'
 place_of_birth:
 - country: Egypt
-documents:
+documents: []

@@ -32,7 +32,7 @@ aliases:
   alias_name: Bukhori
 - quality: Good
   alias_name: Bukhory
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1977-07-06'
@@ -40,4 +40,4 @@ place_of_birth:
 - city: Cianjur
   state_province: West Java
   country: Indonesia
-documents:
+documents: []

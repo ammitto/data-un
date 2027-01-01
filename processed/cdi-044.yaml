@@ -19,7 +19,7 @@ designations:
 list_type:
   value:
   - UN List
-aliases:
+aliases: []
 addresses:
 - country: Democratic Republic of the Congo
 date_of_birth:
@@ -28,4 +28,4 @@ date_of_birth:
 place_of_birth:
 - city: Camp Kokolo, Kinshasa
   country: Democratic Republic of the Congo
-documents:
+documents: []

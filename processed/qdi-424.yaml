@@ -23,7 +23,7 @@ aliases:
   alias_name: Ag Mossa
 - quality: Good
   alias_name: Ammi Salim
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1958-01-01'
@@ -31,5 +31,5 @@ date_of_birth:
   date: '1952-12-31'
 - type_of_date: EXACT
   date: '1956-10-28'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

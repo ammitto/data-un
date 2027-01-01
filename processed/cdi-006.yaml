@@ -17,7 +17,7 @@ list_type:
 last_day_updated:
   value:
   - '2016-10-13'
-aliases:
+aliases: []
 addresses:
 - country: Democratic Republic of the Congo
   note: in prison
@@ -27,4 +27,4 @@ date_of_birth:
 place_of_birth:
 - state_province: Mambasa, Ituri Province
   country: Democratic Republic of the Congo
-documents:
+documents: []

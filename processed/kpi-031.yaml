@@ -16,9 +16,9 @@ list_type:
 aliases:
 - quality: Good
   alias_name: Son Min
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1980-05-20'
-place_of_birth:
-documents:
+place_of_birth: []
+documents: []

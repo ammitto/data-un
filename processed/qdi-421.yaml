@@ -20,12 +20,12 @@ last_day_updated:
   value:
   - '2019-03-13'
   - '2025-03-11'
-aliases:
-addresses:
+aliases: []
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   date: '1989-05-09'
 place_of_birth:
 - city: Jeddah
   country: Saudi Arabia
-documents:
+documents: []

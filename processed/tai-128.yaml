@@ -36,7 +36,7 @@ aliases:
   alias_name: Abdul Qadir Haqqani
 - quality: Good
   alias_name: Abdul Qadir Basir
-addresses:
+addresses: []
 date_of_birth:
 - type_of_date: EXACT
   year: 1964
